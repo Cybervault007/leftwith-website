@@ -11,3 +11,8 @@
 @media(max-width:900px){.catalogue-grid{grid-template-columns:1fr}.catalogue-card>p{min-height:0}.check-panel{grid-template-columns:1fr}.check-result{min-height:0}.web-hero-copy .hero-secondary{margin-left:0}.catalogue-card{padding:20px}}
 @media(max-width:780px){.mobile-nav{grid-template-columns:repeat(5,minmax(0,1fr))}.mobile-nav button{font-size:.74rem;padding:5px 2px;min-width:0}.mobile-nav span{font-size:1.15rem}.web-hero-copy .hero-secondary{justify-content:center;display:flex;margin:6px 0 0;min-height:44px}.check-card .section-intro{margin-bottom:16px}.check-form select{font-size:16px}.choice-chevron{font-size:1.4rem}.check-result{padding:18px}.catalogue-items summary{font-size:.96rem}.app-content .catalogue-items summary{font-size:.92rem}.choice{min-height:66px}.web-header .header nav>a.btn{font-size:.88rem}.guide-panel .choice-section .choice{max-width:100%;overflow-wrap:anywhere}.app-top .role-picker{font-size:16px}.app-shell{min-width:0}}
 @media(max-width:360px){.mobile-nav button{font-size:.65rem}.choice .bullet{width:31px;height:31px}.choice{padding:10px;gap:9px}.check-card{padding:15px}}
+
+/* V3.1: allow longer custody labels and journal references to wrap on small screens. */
+.parcel-item{grid-template-columns:40px minmax(0,1fr) auto}.parcel-item>span,.heading>div,.details-box>div,.timeline li{min-width:0;overflow-wrap:anywhere}.pill{max-width:100%;overflow-wrap:anywhere}.heading>div{flex:1 1 auto}.metric{min-width:0;overflow-wrap:anywhere}
+@media(max-width:780px){.parcel-item{grid-template-columns:36px minmax(0,1fr)}.details-box{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.details-box{grid-template-columns:1fr}.metric-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
